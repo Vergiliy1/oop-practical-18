@@ -1,0 +1,29 @@
+storage saves/demo_states.json
+add container heading
+Навчальний документ
+1
+cd --id 2
+add leaf paragraph
+Цей текст можна зберегти, відновити та вивести у файл.
+add leaf link
+Python
+https://www.python.org/
+add leaf image
+assets/python.svg
+Логотип Python
+add container heading
+Висновок
+2
+cd --id 6
+add leaf paragraph
+Структура, порядок і поточний шлях відновлюються з JSON.
+save документ
+cd /
+print --whole --id
+load документ
+pwd
+output file saves/document.txt
+show
+output console
+saves
+exit
